@@ -66,3 +66,4 @@ Yes. Open the effects panel and assign each layer to a distinct output channel.
 Spitfire Audio and Aperture are trademarks of Spitfire Audio Holdings Ltd. This page is an unofficial reference and is not affiliated with or endorsed by Spitfire Audio.
 
 <!-- m:6ee5ccf227 -->
+
